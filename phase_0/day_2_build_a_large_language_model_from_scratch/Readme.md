@@ -269,3 +269,99 @@ Transformers can also be used in:
 Some LLMs use:
 - Recurrent architectures
 - Convolutional architectures
+
+## 1.5 Utilizing large datasets
+Large Language Models (LLMs) like GPT and BERT are pretrained on massive and diverse text datasets from sources such as websites, books, Reddit links, and Wikipedia. GPT-3, for example, used a sampled subset of about **300 billion tokens** from datasets including CommonCrawl, WebText2, Books, and Wikipedia.
+
+This large-scale training helps models learn:
+- Language structure and grammar
+- Context and meaning
+- General knowledge
+- Ability to perform many tasks
+
+The training process has two stages:
+
+1. **Pretraining**  
+   The model learns general language patterns from huge datasets. This stage is extremely expensive and resource-intensive.
+
+2. **Finetuning**  
+   The pretrained model is adapted to specific tasks using smaller datasets, requiring much less computation.
+
+Because pretrained models can be reused for many applications, they are also called **foundation models** or **base models**.
+
+
+## 1.6 A closer look at the GPT architecture
+GPT stands for **Generative Pretrained Transformer**, introduced by OpenAI in 2018. GPT-3 is a much larger version trained on more data, and ChatGPT was created by finetuning GPT-3 with instruction-based training.
+
+GPT models are mainly trained using a simple task called **next-word prediction**:
+- The model predicts the next word based on previous words.
+- This is a form of **self-supervised learning**, because the training labels are generated automatically from the text itself.
+
+Unlike the original Transformer architecture, GPT only uses the **decoder** part of the transformer. It generates text from left to right, one word at a time, making it an **autoregressive model**.
+
+Key characteristics of GPT:
+- Uses decoder-only transformer architecture
+- Predicts text sequentially
+- Learns from massive unlabeled datasets
+- Large scale (GPT-3 has 96 layers and 175 billion parameters)
+
+Although GPT is trained mainly for next-word prediction, it can also perform many other tasks such as:
+- Translation
+- Text classification
+- Spelling correction
+- Question answering
+
+These unexpected abilities are called **emergent behaviors**, meaning the model learns capabilities that it was not explicitly trained for through exposure to large and diverse datasets.
+
+## 1.7 Building a large language model
+
+This chapter introduced the foundations of Large Language Models (LLMs) and outlined the process of building a GPT-like model from scratch in three stages:
+
+![figure](./the_stages_of_building_LLMs.png)
+
+1. **Understanding Core Components**  
+   Learn data preprocessing and implement the attention mechanism, which is the core of modern LLMs.
+
+2. **Pretraining a GPT-like Model**  
+   Build and train a small GPT-style model capable of generating text, while also learning how to evaluate LLM performance. Since full-scale pretraining is extremely expensive, the book focuses on smaller educational examples and using pretrained open-source weights.
+
+3. **Finetuning for Real Tasks**  
+   Adapt a pretrained model to perform practical tasks such as:
+   - Answering questions
+   - Following instructions
+   - Text classification
+
+Overall, the book focuses on understanding how GPT-style LLMs work by implementing the architecture, training process, and finetuning pipeline step by step.
+
+
+
+## 1.8 Summary
+- LLMs have transformed the field of natural language processing, which
+previously mostly relied on explicit rule-based systems and simpler statistical methods. 
+The advent of LLMs introduced new deep learning-
+driven approaches that led to advancements in understanding, generating, and translating human language.
+- Modern LLMs are trained in two main steps.
+- First, they are pretrained on a large corpus of unlabeled text by using the
+prediction of the next word in a sentence as a "label."
+- Then, they are finetuned on a smaller, labeled target dataset to follow
+instructions or perform classification tasks.
+- LLMs are based on the transformer architecture. The key idea of the
+transformer architecture is an attention mechanism that gives the LLM
+selective access to the whole input sequence when generating the output
+one word at a time.
+- The original transformer architecture consists of an encoder for parsing
+text and a decoder for generating text.
+- LLMs for generating text and following instructions, such as GPT-3 and
+ChatGPT, only implement decoder modules, simplifying the
+architecture.
+- Large datasets consisting of billions of words are essential for
+pretraining LLMs. In this book, we will implement and train LLMs on
+small datasets for educational purposes but also see how we can load
+openly available model weights.
+- While the general pretraining task for GPT-like models is to predict the
+next word in a sentence, these LLMs exhibit "emergent" properties such
+as capabilities to classify, translate, or summarize texts.
+- Once an LLM is pretrained, the resulting foundation model can be
+finetuned more efficiently for various downstream tasks.
+- LLMs finetuned on custom datasets can outperform general LLMs on
+specific tasks.
