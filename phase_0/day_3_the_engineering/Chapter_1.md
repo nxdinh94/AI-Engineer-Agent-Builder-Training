@@ -43,4 +43,245 @@ In general,
 though this is not always true, the more parameters a model has, the greater its
 capacity to learn desired behaviors.
 
-# next From Large Language Models to Foundation Models
+## From Large Language Models to Foundation Models
+### Multimodal Models and Foundation Models
+
+#### Why Language Models Need More Than Text
+
+Traditional language models are powerful but limited to processing text.
+
+Humans understand the world through multiple senses, including:
+
+- Vision
+- Hearing
+- Touch
+- Language
+
+To operate effectively in real-world environments, AI systems must be able to process multiple types of data, not just text.
+
+---
+
+#### From LLMs to Foundation Models
+
+Modern models such as:
+
+- GPT-4V
+- Claude 3
+- Gemini
+
+can understand both text and images.
+
+Some advanced models can also process:
+
+- Videos
+- 3D assets
+- Protein structures
+- Other complex modalities
+
+Because they support multiple data types and can be adapted for many tasks, these systems are better described as **Foundation Models** rather than simply Large Language Models (LLMs).
+
+##### Why "Foundation"?
+
+The term reflects:
+
+1. Their central role as the foundation of AI applications.
+2. Their ability to be adapted and extended for many different use cases.
+
+---
+
+#### Traditional AI vs Foundation Models
+
+Historically, AI research was separated by modality.
+
+##### Natural Language Processing (NLP)
+Works only with text.
+
+Examples:
+- Translation
+- Spam detection
+- Text classification
+
+##### Computer Vision
+Works only with images.
+
+Examples:
+- Object detection
+- Image classification
+
+##### Audio Processing
+Works only with sound.
+
+Examples:
+- Speech-to-Text (STT)
+- Text-to-Speech (TTS)
+
+Foundation models break these boundaries by handling multiple modalities within a single model.
+
+---
+
+#### Multimodal Models
+
+A model capable of processing more than one type of data is called a **Multimodal Model**.
+
+Examples of supported modalities:
+
+- Text
+- Images
+- Audio
+- Video
+
+##### Large Multimodal Models (LMMs)
+
+Generative multimodal models are often called **Large Multimodal Models (LMMs)**.
+
+Unlike traditional language models that predict the next token using only text, multimodal models generate outputs based on information from multiple modalities simultaneously.
+
+Example:
+
+Text Input + Image Input
+          ↓
+    Multimodal Model
+          ↓
+      Next Token
+
+## From Foundation Models to AI Engineering
+### The Rise of AI Engineering
+
+AI engineering is the practice of building applications on top of **foundation models** rather than training machine learning models from scratch.
+
+Traditional **ML engineering** focuses on developing and deploying ML models, while **AI engineering** focuses on leveraging powerful existing models such as GPT, Claude, Gemini, and others.
+
+---
+
+#### Why AI Engineering Is Growing Rapidly
+
+##### 1. General-Purpose AI Capabilities
+
+Foundation models can perform a wide variety of tasks:
+
+- Writing emails and reports
+- Answering customer requests
+- Explaining contracts
+- Generating images and videos
+- Assisting with coding
+- Creating synthetic training data
+
+This dramatically expands the number of applications AI can support and increases demand for AI-powered products.
+
+---
+
+##### 2. Increased AI Investment
+
+The success of ChatGPT triggered massive investment from:
+
+- Venture capital firms
+- Enterprises
+- Governments
+
+Key observations:
+
+- AI application costs have decreased significantly.
+- Goldman Sachs estimated AI investment could reach:
+  - **$100 billion in the United States**
+  - **$200 billion globally by 2025**
+- AI is increasingly viewed as a competitive advantage.
+- More S&P 500 companies are mentioning AI in earnings calls than ever before.
+
+---
+
+##### 3. Lower Barrier to Entry
+
+Modern AI is accessible through APIs.
+
+Instead of:
+
+- Training models
+- Managing GPUs
+- Hosting infrastructure
+
+Developers can simply:
+
+1. Send a request to an API
+2. Receive AI-generated output
+
+Benefits:
+
+- Faster development
+- Lower infrastructure requirements
+- Non-programmers can build AI applications
+- AI itself can generate much of the required code
+
+This allows almost anyone to create AI-powered products.
+
+---
+
+#### Who Builds Foundation Models?
+
+Due to the enormous resources required, foundation models are typically developed by:
+
+- Google
+- Microsoft
+- Meta
+- Baidu
+- Tencent
+- OpenAI
+- Anthropic
+- Mistral
+- Governments and large research organizations
+
+Most companies focus on **adapting and integrating** these models into domain-specific applications rather than building their own foundation models.
+
+---
+
+#### Explosive Growth of AI Engineering
+
+AI engineering has become one of the fastest-growing engineering disciplines.
+
+Evidence includes:
+
+##### Popular AI Engineering Tools
+
+- AutoGPT
+- LangChain
+- Ollama
+- Stable Diffusion Web UI
+
+##### Growing Professional Skills
+
+- Generative AI
+- Prompt Engineering
+- ChatGPT
+- Prompt Crafting
+
+These skills have seen dramatic growth in professional adoption.
+
+---
+
+#### Why Use the Term "AI Engineering"?
+
+The author prefers **AI Engineering** over terms like:
+
+- ML Engineering
+- MLOps
+- AIOps
+- LLMOps
+
+Reasons:
+
+- Foundation-model development differs significantly from traditional ML workflows.
+- The focus is on engineering applications around foundation models rather than operational management.
+- Surveys of practitioners show that most prefer the term **AI Engineering**.
+
+---
+
+#### Key Takeaway
+
+**AI Engineering = Building applications using existing foundation models.**
+
+Its rapid rise is driven by:
+
+1. **Powerful general-purpose AI capabilities**
+2. **Massive industry investment**
+3. **Extremely low barriers to development**
+
+As foundation models become more capable and accessible, AI engineering is emerging as one of the most important software disciplines of the modern era.
